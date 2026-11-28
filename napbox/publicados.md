@@ -2,3 +2,4 @@
 2026-11-23 | kit-siesta | regalo de Navidad | 18108027266007852
 2026-11-24 | antifaz-seda | problema-solución (luz) | 18124490008741454
 2026-11-27 | tapones-espuma | problema-solución (ruido: ronquidos) | 18105262280415987
+2026-11-28 | almohada-viaje | momento de uso (tren/avión) | 18042371120814673
