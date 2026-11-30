@@ -4,3 +4,4 @@
 2026-11-27 | tapones-espuma | problema-solución (ruido: ronquidos) | 18105262280415987
 2026-11-28 | almohada-viaje | momento de uso (tren/avión) | 18042371120814673
 2026-11-29 | cojin-lumbar | problema-solución (oficina: muchas horas sentado) | 18108232544017965
+2026-11-30 | reposapies-viaje | Paco lo prueba (viajes: piernas colgando en el avión) — producto nuevo | 18656337208005399
