@@ -6,3 +6,4 @@
 2026-11-29 | cojin-lumbar | problema-solución (oficina: muchas horas sentado) | 18108232544017965
 2026-11-30 | reposapies-viaje | Paco lo prueba (viajes: piernas colgando en el avión) — producto nuevo | 18656337208005399
 2026-12-01 | pack-noche | sabías que (turno de noche: dormir de día; puerta acorazada 20 t, camión basura ~100 dB), low-poly | 17921437929554527
+2026-12-04 | manta-siesta | sabías que (frío en el sofá; horno de pizza 400 °C, radiador 2.000 W), regalo, low-poly, palabra clave SIESTA | DgifPkHBGaK (media_id pendiente)
