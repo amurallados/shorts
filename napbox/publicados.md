@@ -8,3 +8,4 @@
 2026-12-01 | pack-noche | sabías que (turno de noche: dormir de día; puerta acorazada 20 t, camión basura ~100 dB), low-poly | 17921437929554527
 2026-12-04 | manta-siesta | sabías que (frío en el sofá; horno de pizza 400 °C, radiador 2.000 W), regalo, low-poly, palabra clave SIESTA | 17907075639673910 (comentario con enlace: no puesto, la llamada se interrumpió)
 2026-12-06 | kit-siesta | sabías que amigo invisible (cama de agua 900 kg, Transiberiano 9.300 km), regalo, low-poly, voz Gabriel Blanco | 18123538874082618
+# Corrección 07-12-2026 (Windsor get_data): el Reel del Kit Siesta del 05-12 SÍ salió, dos veces: 18113605765918035 (19:33 UTC, alcance 1.083) y 18122928397785340 (19:45 UTC, alcance 141). El del 06-12 (18123538874082618) es una tercera copia con otra voz.
