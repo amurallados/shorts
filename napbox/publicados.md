@@ -10,3 +10,4 @@
 2026-12-06 | kit-siesta | sabías que amigo invisible (cama de agua 900 kg, Transiberiano 9.300 km), regalo, low-poly, voz Gabriel Blanco | 18123538874082618
 # Corrección 07-12-2026 (Windsor get_data): el Reel del Kit Siesta del 05-12 SÍ salió, dos veces: 18113605765918035 (19:33 UTC, alcance 1.083) y 18122928397785340 (19:45 UTC, alcance 141). El del 06-12 (18123538874082618) es una tercera copia con otra voz.
 2026-12-07 | antifaz-3d | Paco lo prueba (turno de noche, sol de mediodía), low-poly, voz Gabriel Blanco | Metricool 457518088 (IG Reel + TikTok, 18:15 Madrid)
+2026-12-08 | almohada-viaje | sabías que regalo para el que viaja (cabeza 5 kg como una sandía, Madrid-Nueva York 8 h), low-poly, voz Gabriel Blanco, palabra clave VIAJE | 18393113104300025
