@@ -12,3 +12,4 @@
 2026-12-07 | antifaz-3d | Paco lo prueba (turno de noche, sol de mediodía), low-poly, voz Gabriel Blanco | Metricool 457518088 (IG Reel + TikTok, 18:15 Madrid)
 2026-12-08 | almohada-viaje | sabías que regalo para el que viaja (cabeza 5 kg como una sandía, Madrid-Nueva York 8 h), low-poly, voz Gabriel Blanco, palabra clave VIAJE | 18393113104300025
 2026-12-10 | antifaz-seda | formato claro: padres con bebé que duermen de día, también como regalo, low-poly, voz Gabriel Blanco, palabra clave ANTIFAZ | 17983624232925268
+2026-12-11 | diadema-bluetooth-dormir | formato claro: auriculares que se clavan al dormir con música (altavoces planos, de lado, también antifaz), producto nuevo, low-poly, voz Gabriel Blanco, palabra clave MÚSICA | publicado 19:02 UTC (Windsor dio timeout pero salió; media_id sin leer por el bloqueo de lecturas de Windsor; comentario con enlace no puesto)
