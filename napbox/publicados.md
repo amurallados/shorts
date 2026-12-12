@@ -13,3 +13,4 @@
 2026-12-08 | almohada-viaje | sabías que regalo para el que viaja (cabeza 5 kg como una sandía, Madrid-Nueva York 8 h), low-poly, voz Gabriel Blanco, palabra clave VIAJE | 18393113104300025
 2026-12-10 | antifaz-seda | formato claro: padres con bebé que duermen de día, también como regalo, low-poly, voz Gabriel Blanco, palabra clave ANTIFAZ | 17983624232925268
 2026-12-11 | diadema-bluetooth-dormir | formato claro: auriculares que se clavan al dormir con música (altavoces planos, de lado, también antifaz), producto nuevo, low-poly, voz Gabriel Blanco, palabra clave MÚSICA | publicado 19:02 UTC (Windsor dio timeout pero salió; media_id sin leer por el bloqueo de lecturas de Windsor; comentario con enlace no puesto)
+2026-12-12 | pack-noche | formato claro: turno de noche, por la mañana luz y ruido de la calle (antifaz + 10 tapones, más barato que por separado), low-poly, voz Gabriel Blanco, palabra clave NOCHE | 18155558443556041 (comentario enlace 18122392312801850)
