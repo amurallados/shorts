@@ -21,3 +21,4 @@
 2026-12-18 | pack-noche | estructura sintaxio: turno de noche y obra del vecino a las 8, burrada (batería a las 3 AM), 'el día antes' Pack Noche, ahorro 5,90 € (ficha corregida), low-poly, voz Gabriel Blanco, palabra clave NOCHE | 18229953706338032 (comentario enlace 18095586530245556)
 2026-12-19 | reposapies-viaje | sintaxio: volver al pueblo por Navidad en bus de 8 h, piernas como morcillas; burrada subir el sofá al autobús, melón; el día antes, reposapiés en la mochila | 18149556886606675
 2026-12-20 | antifaz-3d | sintaxio: siesta tras la comida de Navidad con el sol de las 4 en la cara; burrada tapar la ventana con el mantel lleno de turrón, melón | 17917483548580271
+2026-12-22 | almohada-viaje | sintaxio: volver a casa por Navidad en tren babeando en el hombro de un desconocido; burrada atarte la cabeza al asiento con la bufanda, pringao; el día antes, almohada (tarea de los lunes, TikTok + IG) | Metricool 478421489 (programado 22-12 12:30 Madrid)
